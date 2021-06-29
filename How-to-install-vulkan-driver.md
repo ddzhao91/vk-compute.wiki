@@ -1,3 +1,7 @@
+# ARM Mali GPU
+  
+refer to AMD below
+
 # Debian
 **AMD** If you don't mind doing something a bit crazy and experimental, you can follow the Ubuntu procedure to get the latest versions of Mesa. Otherwise, just run the linux command below.  
 
